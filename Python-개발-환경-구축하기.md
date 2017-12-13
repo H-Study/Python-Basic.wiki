@@ -8,6 +8,7 @@ feat. [pyenv](https://github.com/pyenv/pyenv) & [virtualenv](https://virtualenv.
 1. pyenv 사용 방법
 1. virtualenv 설치
 1. virtualenv 사용 방법
+1. autoenv 설치
 
 ## python 설치 feat. pyenv
 
@@ -33,7 +34,7 @@ homebrew 안쓰면 [링크](https://github.com/pyenv/pyenv#installation)를 따�
 > echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
 
 # pyenv init
-> echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.bash_profile
+> echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
 ```
 
 새 shell 을 열어봅니다.(source 를 사용해도 될거 같은데, 이 경우 pyenv init 이 잘 적용이 안됨)
@@ -67,13 +68,35 @@ Python 3.6.3
 python 3.6.3 으로 버전이 바뀐걸 확인할 수 있습니다.
 
 ## virtualenv 설치
-~파이썬이 버전별로 호환도 안되고 읍읍~ 프로젝트별로 파이썬 개발 환경을 분리해줄 필요성이 있다. 매우. 요떄 사용하는 것이 virtualenv 라는 것인데, 이를 사용하면 프로젝트별 독립적 환경을 만들 수 있다.
+~파이썬이 버전별로 호환도 안되고 읍읍~ 프로젝트별로 파이썬 개발 환경을 분리해줄 필요성이 있습니다. 요떄 사용하는 것이 virtualenv 라는 것인데, 이를 사용하면 프로젝트별 독립적 환경을 만들 수 있습니다.
 
+`pip`로 설치하는 문서가 많은데, 여기서는 `pip` 가 아닌 `homebrew` 로 설치합니다. (취존해줍니다)
+또한 pyenv 플러그인인 `pyenv-virtualenv`을 설치합니다. 자세한건 [문서](https://github.com/pyenv/pyenv-virtualenv#pyenv-virtualenv)를 참고합니다.
 
+```
+> brew install pyenv-virtualenv
+```
+설치가 잘 되었으면 이것도 init 을 추가하고 shell 을 다시 열어봅니다.
+```
+> echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile
+```
+
+## virtualenv 사용 방법
+
+환경을 구성하고자 하는 프로젝트로 이동한 후, 환경파일을 생성합니다.
+아래 예시를 참고합니다.
+* project 디렉토리: __python-basic__ 이고
+* 개발 환경명: __python-basic-env__
+* python 3.6.3 사용
+```
+> cd python-basic
+```
 
 ---
-참고 문서
+# 참고 문서
 * https://tutorial.djangogirls.org/ko/installation/
 * https://jiyeonseo.github.io/2016/07/27/install-pyenv/
 * https://github.com/pyenv/pyenv#installation
 * https://virtualenv.pypa.io/en/stable/installation/
+* https://github.com/pyenv/pyenv-virtualenv
+* https://ansuchan.com/how-to-set-python-dev-env/
