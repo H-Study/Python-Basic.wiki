@@ -6,6 +6,10 @@
 
 [Anaconda](https://www.anaconda.com) 또는 pip 를 통해 설치 할 수 있다.
 
+```
+> pip install jupyter
+```
+
 ---
 참고 문서
 1. http://cyan91.tistory.com/7
