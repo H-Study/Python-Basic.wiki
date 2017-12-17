@@ -84,12 +84,25 @@ python 3.6.3 으로 버전이 바뀐걸 확인할 수 있습니다.
 ## virtualenv 사용 방법
 
 환경을 구성하고자 하는 프로젝트로 이동한 후, 환경파일을 생성합니다.
+
+* `pyenv virtualenv ([target python version]) [environment name]` : create new virtual environment. 파이썬 버전을 생략하는 경우, 현재 활성화된 파이썬 버전으로 환경파일 생성
+* `pyenv shell [environment name]` : use virtual environment.
+
 아래 예시를 참고합니다.
 * project 디렉토리: __python-basic__ 이고
-* 개발 환경명: __python-basic-env__
+* 개발 환경명: __py-basic-env-3.6.3__
 * python 3.6.3 사용
 ```
 > cd python-basic
+> pyenv virtualenv 3.6.3 py-basic-env-3.6.3
+
+# 환경파일 생성 확인
+> pyenv virtualenvs
+  3.6.3/envs/py-basic-env-3.6.3 (created from /Users/Kimemin/.pyenv/versions/3.6.3)
+  py-basic-env-3.6.3 (created from /Users/Kimemin/.pyenv/versions/3.6.3)
+
+# 환경파일 사용
+> pyenv shell py-basic-env-3.6.3
 ```
 
 ---
