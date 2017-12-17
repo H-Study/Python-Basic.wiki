@@ -10,6 +10,12 @@
 > pip install jupyter
 ```
 
+## 구동
+
+```
+> jupyter notebook
+```
+
 ---
 참고 문서
 1. http://cyan91.tistory.com/7
