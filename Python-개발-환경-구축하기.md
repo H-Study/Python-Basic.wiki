@@ -105,6 +105,8 @@ python 3.6.3 으로 버전이 바뀐걸 확인할 수 있습니다.
 > pyenv shell py-basic-env-3.6.3
 ```
 
+## autoenv 설치
+
 ---
 # 참고 문서
 * https://tutorial.djangogirls.org/ko/installation/
