@@ -87,6 +87,8 @@ python 3.6.3 으로 버전이 바뀐걸 확인할 수 있습니다.
 
 * `pyenv virtualenv ([target python version]) [environment name]` : create new virtual environment. 파이썬 버전을 생략하는 경우, 현재 활성화된 파이썬 버전으로 환경파일 생성
 * `pyenv shell [environment name]` : use virtual environment.
+* `pyenv virtualenv` : virtualenv 환경 리스트를 조회
+* `pyenv uninstall [environment name]` : virtualenv 환경 삭제
 
 아래 예시를 참고합니다.
 * project 디렉토리: __python-basic__ 이고
